@@ -96,7 +96,7 @@ FROM retail_sales
 WHERE 
     category = 'Clothing'
     AND 
-    DATE_FORMAT(sale_date, 'YYYY-MM') = '2022-11'
+    DATE_FORMAT(sale_date, '%Y-%m') = '2022-11'
     AND
     quantity >= 4;
 ```
